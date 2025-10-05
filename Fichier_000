@@ -1,0 +1,447 @@
+<html class="dark"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" href="https://e-vote-gabon-prototype-citoyen-de-vote-electronique-yad14ng.rork.app/assets/./assets/images/icon.png"/><title>E-Vote Gabon - Prototype citoyen de vote électronique – Preview on Rork</title><meta http-equiv="refresh" content="0;url=exp://e-vote-gabon-prototype-citoyen-de-vote-electronique-yad14ng.rork.app/"/><meta name="apple-itunes-app" content="app-id=982107779, app-argument=exp://e-vote-gabon-prototype-citoyen-de-vote-electronique-yad14ng.rork.app/"/><script defer="" data-domain="rork.app" src="https://plausible.io/js/script.js"></script><style>
+          :root {
+            --background: 240 10% 3.9%;
+            --foreground: 0 0% 98%;
+            --card: 240 10% 3.9%;
+            --card-foreground: 0 0% 98%;
+            --popover: 240 10% 3.9%;
+            --popover-foreground: 0 0% 98%;
+            --primary: 0 0% 98%;
+            --primary-foreground: 240 5.9% 10%;
+            --secondary: 240 3.7% 15.9%;
+            --secondary-foreground: 0 0% 98%;
+            --muted: 240 3.7% 15.9%;
+            --muted-foreground: 240 5% 64.9%;
+            --accent: 240 3.7% 15.9%;
+            --accent-foreground: 0 0% 98%;
+            --destructive: 0 62.8% 30.6%;
+            --destructive-foreground: 0 0% 98%;
+            --border: 240 3.7% 15.9%;
+            --input: 240 3.7% 15.9%;
+            --ring: 240 4.9% 83.9%;
+            --radius: 0.5rem;
+          }
+
+          * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            border-color: hsl(var(--border));
+          }
+
+          body {
+            min-height: 100dvh;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: hsl(var(--background));
+            color: hsl(var(--foreground));
+            display: flex;
+            flex-direction: column;
+          }
+
+          .main-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            justify-content: center;
+          }
+
+          @media (min-width: 769px) {
+            .main-content {
+              padding: 48px 0;
+            }
+          }
+        </style></head><body><a href="https://rork.com" target="_blank" class="logo-container"><style>
+        .logo-container {
+          display: flex;
+          align-items: center;
+          gap: 8px;
+          position: absolute;
+          top: 18px;
+          left: 20px;
+          z-index: 10;
+        }
+
+        .logo {
+          width: 20px;
+          height: 20px;
+          color: hsl(var(--foreground));
+        }
+
+        .logo-text {
+          font-size: 20px;
+          font-weight: 600;
+          color: hsl(var(--foreground));
+        }
+      </style><svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg" class="logo"><circle cx="12" cy="12" r="10" fill="currentColor"></circle></svg><div class="logo-text">Rork</div></a><div class="main-content"><div class="mobile-container"><style>
+        .mobile-container {
+          display: none;
+          text-align: center;
+          padding: 64px 24px 24px 24px;
+          flex: 1;
+          max-width: 400px;
+          margin: 0 auto;
+          width: 100%;
+          height: 100dvh;
+          flex-direction: column;
+          justify-content: center;
+          box-sizing: border-box;
+          position: relative;
+        }
+
+        .mobile-view-content {
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          gap: 24px;
+        }
+
+        .mobile-view-icon {
+          width: 96px;
+          height: 96px;
+          border-radius: 20px;
+        }
+
+        .mobile-view-title {
+          font-size: 28px;
+          font-weight: 600;
+          color: hsl(var(--foreground));
+        }
+
+        .mobile-view-description {
+          color: hsl(var(--muted-foreground));
+          line-height: 1.6;
+          font-size: 16px;
+          max-width: 300px;
+        }
+
+        @media (max-width: 1024px) {
+          .mobile-container {
+            display: flex;
+            flex-direction: column;
+          }
+        }
+      </style><div class="mobile-view-content"><img src="https://e-vote-gabon-prototype-citoyen-de-vote-electronique-yad14ng.rork.app/assets/./assets/images/icon.png" class="mobile-view-icon" alt="E-Vote Gabon - Prototype citoyen de vote électronique icon"/><h2 class="mobile-view-title">E-Vote Gabon - Prototype citoyen de vote électronique</h2><div class="mobile-view-description" id="mobile-description">This is a mini app made in Rork, you need to install Rork app for iOS or Expo Go app for Android to preview it.</div><style>
+        .button {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 100%;
+          height: 48px;
+          border-radius: var(--radius);
+          font-size: 16px;
+          font-weight: 500;
+          border: none;
+          cursor: pointer;
+          text-decoration: none;
+          transition: all 0.2s;
+        }
+
+        .button.primary {
+          background: hsl(var(--primary));
+          color: hsl(var(--primary-foreground));
+        }
+
+        .button.primary:hover {
+          opacity: 0.9;
+        }
+
+        .button.secondary {
+          background: hsl(var(--secondary));
+          color: hsl(var(--secondary-foreground));
+        }
+
+        .button.secondary:hover {
+          background: hsl(var(--secondary) / 0.8);
+        }
+
+        .copy-button {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          background: hsl(var(--primary));
+          color: hsl(var(--primary-foreground));
+          padding: 12px 20px;
+          border-radius: var(--radius);
+          font-size: 16px;
+          font-weight: 500;
+          cursor: pointer;
+          border: none;
+          transition: all 0.2s;
+          width: fit-content;
+        }
+      </style><a href="#" class="button primary install-button" id="install-button">Install Expo Go</a><style>
+        .button {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 100%;
+          height: 48px;
+          border-radius: var(--radius);
+          font-size: 16px;
+          font-weight: 500;
+          border: none;
+          cursor: pointer;
+          text-decoration: none;
+          transition: all 0.2s;
+        }
+
+        .button.primary {
+          background: hsl(var(--primary));
+          color: hsl(var(--primary-foreground));
+        }
+
+        .button.primary:hover {
+          opacity: 0.9;
+        }
+
+        .button.secondary {
+          background: hsl(var(--secondary));
+          color: hsl(var(--secondary-foreground));
+        }
+
+        .button.secondary:hover {
+          background: hsl(var(--secondary) / 0.8);
+        }
+
+        .copy-button {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          background: hsl(var(--primary));
+          color: hsl(var(--primary-foreground));
+          padding: 12px 20px;
+          border-radius: var(--radius);
+          font-size: 16px;
+          font-weight: 500;
+          cursor: pointer;
+          border: none;
+          transition: all 0.2s;
+          width: fit-content;
+        }
+      </style><a href="exp://e-vote-gabon-prototype-citoyen-de-vote-electronique-yad14ng.rork.app/" class="button secondary " id="mobile-open-button">Open in Expo Go</a></div></div><div class="desktop-container"><style>
+        .desktop-container {
+          display: none;
+        }
+
+        @media (min-width: 769px) {
+          .desktop-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            max-width: 1000px;
+            width: 100%;
+            margin: 0 auto;
+            padding: 0 48px;
+          }
+        }
+
+        .app-info {
+          display: flex;
+          flex-direction: column;
+          gap: 24px;
+        }
+
+        .app-header {
+          display: flex;
+          align-items: center;
+          gap: 24px;
+        }
+
+        .app-icon {
+          width: 128px;
+          height: 128px;
+          border-radius: 20px;
+        }
+
+        .app-title {
+          font-size: 32px;
+          font-weight: 600;
+          color: hsl(var(--foreground));
+        }
+
+        .instructions {
+          font-size: 16px;
+          line-height: 1.6;
+          color: hsl(var(--muted-foreground));
+        }
+
+        .copy-button-content {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+        }
+
+        .qr-section {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: center;
+          background: hsl(var(--card));
+          border-radius: var(--radius);
+        }
+
+        .app-subtitle {
+          font-size: 16px;
+          color: hsl(var(--muted-foreground));
+          margin-top: 8px;
+        }
+
+        .main-content {
+          flex: 1;
+          display: flex;
+          flex-direction: column;
+          position: relative;
+          justify-content: center;
+        }
+
+        @media (min-width: 769px) {
+          .main-content {
+            padding: 48px 0;
+          }
+        }
+      </style><div class="app-info"><div class="app-header"><img src="https://e-vote-gabon-prototype-citoyen-de-vote-electronique-yad14ng.rork.app/assets/./assets/images/icon.png" class="app-icon" alt="E-Vote Gabon - Prototype citoyen de vote électronique icon"/><h1 class="app-title">E-Vote Gabon - Prototype citoyen de vote électronique</h1></div><div class="instructions" id="desktop-instructions">Scan QR code to preview the app on your mobile device. You&#x27;ll need Rork app for iOS or Expo Go app for Android.</div><style>
+        .button {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 100%;
+          height: 48px;
+          border-radius: var(--radius);
+          font-size: 16px;
+          font-weight: 500;
+          border: none;
+          cursor: pointer;
+          text-decoration: none;
+          transition: all 0.2s;
+        }
+
+        .button.primary {
+          background: hsl(var(--primary));
+          color: hsl(var(--primary-foreground));
+        }
+
+        .button.primary:hover {
+          opacity: 0.9;
+        }
+
+        .button.secondary {
+          background: hsl(var(--secondary));
+          color: hsl(var(--secondary-foreground));
+        }
+
+        .button.secondary:hover {
+          background: hsl(var(--secondary) / 0.8);
+        }
+
+        .copy-button {
+          display: inline-flex;
+          align-items: center;
+          gap: 8px;
+          background: hsl(var(--primary));
+          color: hsl(var(--primary-foreground));
+          padding: 12px 20px;
+          border-radius: var(--radius);
+          font-size: 16px;
+          font-weight: 500;
+          cursor: pointer;
+          border: none;
+          transition: all 0.2s;
+          width: fit-content;
+        }
+      </style><button class="button primary copy-button"><div class="copy-button-content"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path></svg>Copy link</div></button></div><div class="qr-section"><svg height="320" width="320" viewBox="0 0 41 41" role="img"><path fill="hsl(var(--accent))" d="M0,0 h41v41H0z" shape-rendering="crispEdges"></path><path fill="hsl(var(--foreground))" d="M2 2h7v1H2zM10 2h1v1H10zM12 2h2v1H12zM16 2h5v1H16zM22 2h3v1H22zM26 2h3v1H26zM32,2 h7v1H32zM2 3h1v1H2zM8 3h1v1H8zM10 3h1v1H10zM13 3h3v1H13zM18 3h1v1H18zM21 3h2v1H21zM24 3h1v1H24zM30 3h1v1H30zM32 3h1v1H32zM38,3 h1v1H38zM2 4h1v1H2zM4 4h3v1H4zM8 4h1v1H8zM10 4h1v1H10zM12 4h2v1H12zM15 4h4v1H15zM20 4h2v1H20zM23 4h3v1H23zM27 4h3v1H27zM32 4h1v1H32zM34 4h3v1H34zM38,4 h1v1H38zM2 5h1v1H2zM4 5h3v1H4zM8 5h1v1H8zM13 5h1v1H13zM15 5h1v1H15zM19 5h1v1H19zM23 5h1v1H23zM27 5h1v1H27zM30 5h1v1H30zM32 5h1v1H32zM34 5h3v1H34zM38,5 h1v1H38zM2 6h1v1H2zM4 6h3v1H4zM8 6h1v1H8zM10 6h1v1H10zM12 6h2v1H12zM17 6h2v1H17zM20 6h2v1H20zM28 6h1v1H28zM30 6h1v1H30zM32 6h1v1H32zM34 6h3v1H34zM38,6 h1v1H38zM2 7h1v1H2zM8 7h1v1H8zM11 7h1v1H11zM15 7h2v1H15zM18 7h1v1H18zM22 7h2v1H22zM25 7h1v1H25zM28 7h1v1H28zM32 7h1v1H32zM38,7 h1v1H38zM2 8h7v1H2zM10 8h1v1H10zM12 8h1v1H12zM14 8h1v1H14zM16 8h1v1H16zM18 8h1v1H18zM20 8h1v1H20zM22 8h1v1H22zM24 8h1v1H24zM26 8h1v1H26zM28 8h1v1H28zM30 8h1v1H30zM32,8 h7v1H32zM14 9h1v1H14zM21 9h2v1H21zM25 9h1v1H25zM27 9h1v1H27zM30 9h1v1H30zM2 10h1v1H2zM5 10h7v1H5zM15 10h2v1H15zM18 10h1v1H18zM20 10h1v1H20zM22 10h1v1H22zM25 10h2v1H25zM31 10h1v1H31zM34 10h1v1H34zM36,10 h3v1H36zM2 11h4v1H2zM9 11h3v1H9zM13 11h3v1H13zM19 11h3v1H19zM23 11h1v1H23zM25 11h1v1H25zM28 11h2v1H28zM31 11h1v1H31zM33 11h5v1H33zM3 12h1v1H3zM5 12h5v1H5zM12 12h1v1H12zM14 12h3v1H14zM22 12h1v1H22zM24 12h3v1H24zM28 12h3v1H28zM32 12h2v1H32zM35 12h1v1H35zM38,12 h1v1H38zM3 13h2v1H3zM6 13h1v1H6zM9 13h1v1H9zM11 13h2v1H11zM14 13h1v1H14zM17 13h1v1H17zM19 13h1v1H19zM28 13h1v1H28zM30 13h1v1H30zM32 13h1v1H32zM35,13 h4v1H35zM2 14h1v1H2zM4 14h1v1H4zM6 14h1v1H6zM8 14h1v1H8zM10 14h7v1H10zM18 14h1v1H18zM21 14h2v1H21zM26 14h1v1H26zM29 14h5v1H29zM35 14h1v1H35zM38,14 h1v1H38zM3 15h1v1H3zM5 15h2v1H5zM10 15h5v1H10zM17 15h1v1H17zM19 15h1v1H19zM24 15h2v1H24zM28 15h2v1H28zM34 15h2v1H34zM37 15h1v1H37zM2 16h1v1H2zM6 16h3v1H6zM10 16h1v1H10zM13 16h3v1H13zM17 16h1v1H17zM19 16h1v1H19zM21 16h2v1H21zM24 16h1v1H24zM26 16h4v1H26zM31 16h2v1H31zM34,16 h5v1H34zM2 17h3v1H2zM10 17h1v1H10zM13 17h2v1H13zM16 17h1v1H16zM19 17h4v1H19zM24 17h3v1H24zM32 17h2v1H32zM35 17h3v1H35zM4 18h1v1H4zM6 18h4v1H6zM11 18h3v1H11zM15 18h1v1H15zM17 18h3v1H17zM24 18h4v1H24zM29 18h2v1H29zM32 18h1v1H32zM36 18h1v1H36zM2 19h1v1H2zM4 19h4v1H4zM9 19h3v1H9zM14 19h1v1H14zM18 19h1v1H18zM20 19h3v1H20zM24 19h1v1H24zM28 19h2v1H28zM33 19h1v1H33zM35 19h2v1H35zM5 20h2v1H5zM8 20h1v1H8zM12 20h1v1H12zM15 20h3v1H15zM19 20h3v1H19zM23 20h1v1H23zM25 20h2v1H25zM28 20h2v1H28zM34 20h1v1H34zM36 20h1v1H36zM38,20 h1v1H38zM3 21h1v1H3zM5 21h1v1H5zM9 21h1v1H9zM12 21h1v1H12zM16 21h1v1H16zM21 21h2v1H21zM27 21h2v1H27zM31 21h2v1H31zM34 21h1v1H34zM38,21 h1v1H38zM2 22h1v1H2zM5 22h1v1H5zM8 22h4v1H8zM13 22h2v1H13zM17 22h3v1H17zM21 22h1v1H21zM28 22h1v1H28zM30 22h6v1H30zM3 23h1v1H3zM10 23h3v1H10zM14 23h1v1H14zM16 23h2v1H16zM20 23h2v1H20zM23 23h1v1H23zM25 23h1v1H25zM27 23h3v1H27zM31 23h1v1H31zM34 23h1v1H34zM36 23h1v1H36zM3 24h2v1H3zM6 24h5v1H6zM14 24h1v1H14zM17 24h1v1H17zM19 24h2v1H19zM24 24h3v1H24zM28 24h2v1H28zM31 24h3v1H31zM35 24h1v1H35zM38,24 h1v1H38zM2 25h2v1H2zM7 25h1v1H7zM9 25h1v1H9zM11 25h2v1H11zM15 25h1v1H15zM19 25h1v1H19zM22 25h1v1H22zM25 25h2v1H25zM28 25h1v1H28zM31 25h1v1H31zM33 25h5v1H33zM3 26h3v1H3zM7 26h3v1H7zM11 26h2v1H11zM15 26h6v1H15zM22 26h1v1H22zM25 26h1v1H25zM29 26h2v1H29zM32 26h2v1H32zM38,26 h1v1H38zM2 27h2v1H2zM6 27h1v1H6zM9 27h3v1H9zM15 27h2v1H15zM18 27h1v1H18zM23 27h4v1H23zM28 27h3v1H28zM34 27h3v1H34zM2 28h4v1H2zM7 28h2v1H7zM13 28h2v1H13zM16 28h1v1H16zM18 28h1v1H18zM21 28h1v1H21zM23 28h2v1H23zM28 28h6v1H28zM36,28 h3v1H36zM2 29h1v1H2zM4 29h1v1H4zM6 29h2v1H6zM9 29h2v1H9zM12 29h2v1H12zM15 29h1v1H15zM17 29h1v1H17zM21 29h1v1H21zM26 29h1v1H26zM29 29h1v1H29zM33 29h1v1H33zM35,29 h4v1H35zM2 30h1v1H2zM5 30h4v1H5zM12 30h1v1H12zM15 30h1v1H15zM21 30h2v1H21zM24 30h2v1H24zM27 30h1v1H27zM30 30h7v1H30zM10 31h1v1H10zM12 31h1v1H12zM17 31h1v1H17zM20 31h2v1H20zM29 31h2v1H29zM34 31h1v1H34zM36 31h1v1H36zM2 32h7v1H2zM10 32h4v1H10zM15 32h3v1H15zM21 32h1v1H21zM24 32h2v1H24zM27 32h2v1H27zM30 32h1v1H30zM32 32h1v1H32zM34 32h1v1H34zM38,32 h1v1H38zM2 33h1v1H2zM8 33h1v1H8zM10 33h1v1H10zM12 33h4v1H12zM18 33h4v1H18zM27 33h1v1H27zM29 33h2v1H29zM34 33h1v1H34zM37,33 h2v1H37zM2 34h1v1H2zM4 34h3v1H4zM8 34h1v1H8zM10 34h1v1H10zM12 34h1v1H12zM16 34h1v1H16zM21 34h1v1H21zM25 34h1v1H25zM28 34h7v1H28zM37 34h1v1H37zM2 35h1v1H2zM4 35h3v1H4zM8 35h1v1H8zM10 35h2v1H10zM14 35h1v1H14zM16 35h1v1H16zM18 35h5v1H18zM24 35h6v1H24zM31 35h2v1H31zM35 35h2v1H35zM38,35 h1v1H38zM2 36h1v1H2zM4 36h3v1H4zM8 36h1v1H8zM11 36h2v1H11zM14 36h5v1H14zM23 36h1v1H23zM25 36h3v1H25zM30 36h2v1H30zM34 36h1v1H34zM38,36 h1v1H38zM2 37h1v1H2zM8 37h1v1H8zM11 37h1v1H11zM13 37h1v1H13zM16 37h1v1H16zM18 37h4v1H18zM24 37h2v1H24zM34,37 h5v1H34zM2 38h7v1H2zM10 38h5v1H10zM16 38h3v1H16zM20 38h1v1H20zM22 38h1v1H22zM25 38h2v1H25zM28 38h1v1H28zM30 38h1v1H30zM33 38h1v1H33zM35 38h1v1H35zM38,38 h1v1H38z" shape-rendering="crispEdges"></path></svg><div class="app-subtitle">Scan with your phone camera</div></div></div></div><div class="footer"><style>
+        .footer {
+          padding: 24px;
+          font-size: 16px;
+          color: hsl(var(--muted-foreground));
+          text-align: center;
+          width: 100%;
+        }
+
+        a {
+          color: hsl(var(--primary));
+          text-decoration: none;
+          transition: color 0.2s;
+        }
+
+        a:hover {
+          color: hsl(var(--primary) / 0.8);
+        }
+      </style>Made with ❤️ in<!-- --> <a href="https://rork.com" target="_blank">Rork</a></div><script>
+              const copyButton = document.querySelector('.copy-button');
+              const url = "https://e-vote-gabon-prototype-citoyen-de-vote-electronique-yad14ng.rork.app/";
+              const isRorkApp = false;
+
+              if (copyButton) {
+                copyButton.addEventListener('click', () => {
+                  if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(url).then(() => {
+                      const originalContent = copyButton.innerHTML;
+                      copyButton.textContent = 'Link copied';
+                      setTimeout(() => {
+                        copyButton.innerHTML = originalContent;
+                      }, 2000);
+                    });
+                  } else {
+                    // Fallback for browsers that don't support clipboard API
+                    const textarea = document.createElement('textarea');
+                    textarea.value = url;
+                    textarea.style.position = 'fixed';
+                    textarea.style.opacity = '0';
+                    document.body.appendChild(textarea);
+                    textarea.select();
+                    try {
+                      document.execCommand('copy');
+                      const originalContent = copyButton.innerHTML;
+                      copyButton.textContent = 'Link copied';
+                      setTimeout(() => {
+                        copyButton.innerHTML = originalContent;
+                      }, 2000);
+                    } catch (err) {
+                      console.error('Failed to copy:', err);
+                    }
+                    document.body.removeChild(textarea);
+                  }
+                });
+              }
+
+              // Mobile deep linking and install logic
+              const installButton = document.getElementById('install-button');
+              const mobileDescription = document.getElementById('mobile-description');
+              const mobileOpenButton = document.getElementById('mobile-open-button');
+              const desktopInstructions = document.getElementById('desktop-instructions');
+
+              // Detect OS
+              const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
+              const isAndroid = /Android/.test(navigator.userAgent);
+
+              // Update text content based on isRorkApp (server-side determined)
+              if (isRorkApp) {
+                if (mobileDescription) {
+                  mobileDescription.textContent = 'This is a mini app made in Rork, you need to install Rork App to preview it.';
+                }
+                if (mobileOpenButton) {
+                  mobileOpenButton.textContent = 'Open in Rork App';
+                }
+                if (installButton) {
+                  installButton.textContent = 'Install Rork App';
+                }
+                if (desktopInstructions) {
+                  desktopInstructions.textContent = 'Scan QR code to preview the app on your mobile device. You\'ll need Rork App from App Store.';
+                }
+              }
+
+              // Set install button URLs
+              if (installButton) {
+                if (isRorkApp) {
+                  installButton.href = 'https://apps.apple.com/us/app/rork-vibe-code-apps/id6746410361';
+                } else if (isIOS) {
+                  installButton.href = 'https://apps.apple.com/app/apple-store/id982107779';
+                } else {
+                  // Android uses Expo Go
+                  installButton.href = 'https://play.google.com/store/apps/details?id=host.exp.exponent';
+                }
+              }
+            </script></body></html>
